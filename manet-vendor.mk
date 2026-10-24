@@ -2603,7 +2603,6 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.hardware.aidlbgservice-service.xml \
     vendor.xiaomi.hw.touchfeature-service.xml \
     vendor.xiaomi.sensor.citsensorservice.aidl.xml \
-    ATFWD-daemon \
     adpl \
     adsprpcd \
     audioadsprpcd \
