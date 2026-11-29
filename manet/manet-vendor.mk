@@ -1664,6 +1664,7 @@ PRODUCT_PACKAGES += \
     libthermalclient \
     libthreadutils \
     libtime_genoff \
+    libtinyxml2 \
     libtinyxml2_1 \
     libtlpd \
     libtlpd_configmgr \
