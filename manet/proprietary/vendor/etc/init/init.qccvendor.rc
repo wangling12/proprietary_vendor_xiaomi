@@ -5,6 +5,8 @@
 on post-fs-data
     # create QDMA dropbox
     mkdir /data/vendor/qcc 0770 system system
+    mkdir /data/vendor/qcc/down 0770 system system
+    mkdir /data/vendor/qcc/down/101 0770 system system
     mkdir /data/vendor/qcc/shared 0770 system system
     mkdir /data/vendor/qcc/shared/3 0770 system system
     mkdir /data/vendor/qcc/shared/1501 0770 system system
